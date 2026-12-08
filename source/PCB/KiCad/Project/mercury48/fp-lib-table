@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "keebee")(type "KiCad")(uri "${KIPRJMOD}/../../Libraries/keebee.pretty")(options "")(descr "Original Mercury footprints"))
+  (lib (name "mercury48")(type "KiCad")(uri "${KIPRJMOD}/mercury48.pretty")(options "")(descr "Wireless 48-key revision"))
+)

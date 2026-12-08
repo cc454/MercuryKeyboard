@@ -1,0 +1,327 @@
+(footprint "NiceNano_V2_Overmount"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 1 180)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "97155476-26e8-4cb1-8f09-a214752860ef")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "NiceNano_V2_Overmount"
+		(at 0 -1 0)
+		(layer "Dwgs.User")
+		(hide yes)
+		(uuid "75ee294c-6046-48ea-85e4-43cfa9e9d5ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b6c19f1b-f940-464e-aa64-0fb7e1cbc8d5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d1634b8-d447-4cfe-85b1-017f3f7b3af5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -20.8 -9.1)
+		(end -20.8 9.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "8e76911b-751e-4a4a-9816-521e8c3b4ae0")
+	)
+	(fp_line
+		(start -20.8 -9.1)
+		(end 13.7 -9.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "7ea511d7-8e6a-4a7e-99f0-57284007b273")
+	)
+	(fp_line
+		(start -20.8 9.1)
+		(end 13.7 9.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "c3fce415-dfee-457f-9d6b-afc53648f2fb")
+	)
+	(fp_line
+		(start 13.7 -9.1)
+		(end 13.7 9.1)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "814f8ce7-00ec-4d9e-9216-eaffbd1dd8cb")
+	)
+	(pad "1" thru_hole roundrect
+		(at -15.24 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "5661b363-12d6-4200-bb7f-ea44fff29b98")
+	)
+	(pad "2" thru_hole roundrect
+		(at -12.7 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "e3afb439-b97b-42a2-9219-783e389702b3")
+	)
+	(pad "3" thru_hole roundrect
+		(at -10.16 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "0fb06eb6-9e1b-4fdc-980f-d938d4699762")
+	)
+	(pad "4" thru_hole roundrect
+		(at -7.62 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "f9ff6a9e-3ca6-4f01-8b8f-c2c54ba7bd04")
+	)
+	(pad "5" thru_hole roundrect
+		(at -5.08 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "a38f17ac-ca6f-4a93-a736-87bddb33d3fd")
+	)
+	(pad "6" thru_hole roundrect
+		(at -2.54 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "5a407bb9-eadf-4c04-8a3a-4ecc4b3fc6fe")
+	)
+	(pad "7" thru_hole roundrect
+		(at 0 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "75ce6528-9d0d-4105-842f-fdcddd5aa56f")
+	)
+	(pad "8" thru_hole roundrect
+		(at 2.54 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "d94dfa35-efee-4c2e-88ec-766d742cbb56")
+	)
+	(pad "9" thru_hole roundrect
+		(at 5.08 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "23bd576b-647e-48cf-b064-4465025e71dc")
+	)
+	(pad "10" thru_hole roundrect
+		(at 7.62 7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "8bfc3552-402b-4cd4-a3d2-fb32e614506f")
+	)
+	(pad "15" thru_hole roundrect
+		(at 7.62 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "791c28a0-7359-45df-ac3f-3faee2ede5dc")
+	)
+	(pad "16" thru_hole roundrect
+		(at 5.08 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "4d2b35b8-9cbd-4df6-8061-e034bf3a1caa")
+	)
+	(pad "17" thru_hole roundrect
+		(at 2.54 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "be2aae31-f01f-415c-b531-990120a9d7af")
+	)
+	(pad "18" thru_hole roundrect
+		(at 0 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "00b8a33e-60b5-449f-9a98-1a568bd4751e")
+	)
+	(pad "19" thru_hole roundrect
+		(at -2.54 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "cb2a5efc-f546-413a-8a38-e3f84b79fb5e")
+	)
+	(pad "20" thru_hole roundrect
+		(at -5.08 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "21730199-ba60-4bbb-9cab-88b0fc67e8df")
+	)
+	(pad "21" thru_hole roundrect
+		(at -7.62 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "e94783ca-a4a2-481f-82c4-dca57f5f145c")
+	)
+	(pad "22" thru_hole roundrect
+		(at -10.16 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "b0e86665-a2f3-41f9-926a-e42bf4ad5b4f")
+	)
+	(pad "23" thru_hole roundrect
+		(at -12.7 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "1e8bba30-10e8-4a63-81ed-ec64c66274cb")
+	)
+	(pad "24" thru_hole roundrect
+		(at -15.24 -7.62)
+		(size 1.55 1.95)
+		(drill 1.05
+			(offset 0 -0.32)
+		)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.4)
+		(uuid "e7c2eb85-63e3-4f7f-9917-5cee7045d6f1")
+	)
+	(embedded_fonts no)
+	(model "/Users/danny/Documents/proj/custom-keyboard/kicad-libs/3d_models/ArduinoProMicro.wrl"
+		(offset
+			(xyz -13.96999979 -7.619999886 -5.841999912)
+		)
+		(scale
+			(xyz 0.395 0.395 0.395)
+		)
+		(rotate
+			(xyz 90 180 180)
+		)
+	)
+)

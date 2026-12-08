@@ -1,0 +1,1850 @@
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.2)
+		(legacy_teardrops no)
+	)
+	(paper "A4")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12.000000)
+			(dashed_line_gap_ratio 3.000000)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(hpglpennumber 1)
+			(hpglpenspeed 20)
+			(hpglpendiameter 15.000000)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(net 0 "")
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "07154c72-c0d8-4107-ad19-8673735218d9")
+		(at 47.625 9.525)
+		(property "Reference" "H5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "416fcdd6-19de-469b-9bb5-9791d540c58c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "cd8e26af-7bce-4cba-9120-a119abab91a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ae2c94a-4b70-4066-b6d8-1610dfcc8c56")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6ba8261-c23d-4c35-863e-ac08c24c4c1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "c52f7627-2d50-485c-aa98-c05d73fd5f30")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "152d9664-9a12-40c7-86e7-43d1e7f7f4f8")
+		(at 23.8125 40.6)
+		(property "Reference" "H4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d2ff7bea-552e-4e1d-aa3e-db86f8bce7a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "86b70c8b-988d-465a-babf-76c90dd4a7b6")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ff894ae-fefb-4d23-ad39-4ac9d3ddd71f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "04e64571-1ea6-4b90-9077-f62cedd783c9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "e925da90-3897-4cd2-8ed3-9b316c144e91")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "76a14b87-583d-4142-a6a0-1edb29788422")
+		(at 85.725 -2.5)
+		(property "Reference" "H7"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "efa07fe8-0b0f-454a-92f4-12af95acd777")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9373ea51-5f8d-4506-a7dd-7ec34b6493ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6502a041-2cde-47aa-a310-60640fac8561")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d6b6d7b-1311-446b-9241-0189f127f248")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "3d48d4cb-a825-4468-b608-9bc2eaedff44")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "76e11a1b-b468-4c47-9fa8-e6a5466c4f45")
+		(at 100.0125 47.625)
+		(property "Reference" "H8"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b2c719c4-be4b-461b-8b7b-538347eb9144")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "aaa98959-7002-4f10-b36d-05fec218e76b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26ca2eef-0f87-46a4-a43e-b6e984a20611")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6fc04a6-d5d2-48cc-9f79-e8dd40d9152d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "bec001b2-0afc-4b16-952c-9e28c12595cc")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "8a2b4f7e-0c30-429b-bc53-0da1ed6ad347")
+		(at 61.9125 47.625)
+		(property "Reference" "H6"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0406a77f-fae7-4ba6-8c96-f54dffaa434c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "847cb538-6960-40a5-9780-e2c2778c1097")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70005e34-8951-4b10-8ce8-597d4991b118")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1d6d24e-3f15-4974-9091-027e02a0cda0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "50eb2bed-8d36-4b01-9b5e-2669ae6252ae")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "e05a8545-21be-4c38-8cc8-777f1fdd838b")
+		(at -9.525 -2.5)
+		(property "Reference" "H1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "4157fdf2-2ad3-4a49-95c4-a32e99ed3907")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c041a752-16d8-45ef-bc82-d8693b579261")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3d7464c-c7c9-4eca-9799-d01bce96cd70")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "54d9fd9e-eea6-4735-9f3d-75d3ae96ffdb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "e9d795c8-33e6-4247-8e3f-59b9fb0defa9")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "e0e4d09b-5a8a-4b39-b1e7-7962e1881398")
+		(at 4.7625 40.6)
+		(property "Reference" "H2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bfa2f203-cc37-4410-b15e-951325eb0d23")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2b81b533-1ff4-460e-84b2-62bfbc05a9dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77f75415-6b7b-4981-8d61-8e5a3aec159a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cec83849-fde0-456b-93b1-ad69c4a3efb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "45a028ea-4742-4241-91cb-50eb79f6cc3d")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "mercury48:M2_Clearance_2_3mm"
+		(layer "F.Cu")
+		(uuid "f85c938d-5b66-4f4f-acfb-b65ad8d379e6")
+		(at 9.525 -2.5)
+		(property "Reference" "H3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "703565d6-d6bb-476a-80c1-123206b3ee9f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "M2_Clearance_2_3mm"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d4738149-510c-45d8-b1ca-be8d9870ad46")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88e52f2d-d871-46f2-9bb1-e7562de72b9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "492215f9-c700-4a87-98a9-020c499365ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(pad "" np_thru_hole circle
+			(at 0 0)
+			(size 2.3 2.3)
+			(drill 2.3)
+			(layers "*.Cu" "*.Mask")
+			(uuid "d4cf8621-cc8e-49d9-af3c-3d1f37f317bc")
+		)
+		(embedded_fonts no)
+	)
+	(gr_line
+		(start 105.252387 9.559196)
+		(end 105.08897 9.450004)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "01dabb9f-7ebf-4232-87cd-a5d8556959f1")
+	)
+	(gr_line
+		(start -15.285094 47.723254)
+		(end -15.246757 47.915987)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "045ac4a5-2357-4ab8-84b1-cfa5b0465e12")
+	)
+	(gr_line
+		(start 9.823428 29.349882)
+		(end 9.660037 29.459056)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "047fe327-50dd-417b-8e99-3c372b9a2b7d")
+	)
+	(gr_line
+		(start -29.34988 9.160928)
+		(end -29.210927 9.29988)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "052152b7-55cd-4240-b6a5-0d5f2ce5e7a1")
+	)
+	(gr_line
+		(start 9.187499 29.575)
+		(end -14.385771 29.577249)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "070fe849-0572-40fc-a9f1-09d99c8d92f1")
+	)
+	(gr_line
+		(start 118.896554 46.947537)
+		(end 118.971755 46.765987)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0838fb73-a10c-4aee-8f06-83d16d0a8b58")
+	)
+	(gr_line
+		(start 109.123429 9.900119)
+		(end 108.960038 9.790945)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0911f141-534b-438e-b8bb-a08178f9dc45")
+	)
+	(gr_line
+		(start 110.196467 47.515593)
+		(end 110.38923 47.47725)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0bd8a229-cc99-4b81-af87-befd048e35ee")
+	)
+	(gr_line
+		(start -28.865986 9.484255)
+		(end -28.574999 9.524999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0ceb507d-ae93-4063-bc12-96e5a5d0ed84")
+	)
+	(gr_line
+		(start 109.26238 67.310928)
+		(end 109.371554 67.147537)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0e1cedef-fbb1-4b91-bf52-8cee8d0b034f")
+	)
+	(gr_line
+		(start 118.648428 28.950119)
+		(end 118.485037 28.840944)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "0e6143f4-d257-4f98-80c6-38da3c7dc297")
+	)
+	(gr_line
+		(start -14.760114 29.690805)
+		(end -14.92353 29.799997)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "11cfb67e-01d7-487e-a1e4-e71077bd538d")
+	)
+	(gr_line
+		(start 105.08897 9.450004)
+		(end 104.949996 9.311029)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "12c2d17b-daae-437d-babc-6fc503cb097c")
+	)
+	(gr_line
+		(start -29.459054 8.997537)
+		(end -29.34988 9.160928)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "12d4238b-90f4-483c-bc9e-1bf319811f93")
+	)
+	(gr_line
+		(start 118.485037 47.359055)
+		(end 118.648428 47.24988)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "12f96f9c-e2ab-4a44-a531-baebeb964ff8")
+	)
+	(gr_line
+		(start 51.914962 67.559054)
+		(end 52.096512 67.634255)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "131ccc5f-2470-4ebe-a431-cc5c89d3b30b")
+	)
+	(gr_line
+		(start -15.171697 30.102388)
+		(end -15.246909 30.283968)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "13333d42-ea07-4aa5-a536-860595e0b0d2")
+	)
+	(gr_line
+		(start -29.575 8.525)
+		(end -29.534255 8.815987)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "15d98e83-fec3-44cb-a454-35d1c870c2e6")
+	)
+	(gr_line
+		(start 110.014887 28.609196)
+		(end 109.85147 28.500004)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "16291f14-99d6-4b11-ab25-4d9e7c203ebb")
+	)
+	(gr_line
+		(start -29.21103 -10.300004)
+		(end -29.350004 -10.161029)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "163f98c1-bb8a-4c19-9bcc-07197af528a5")
+	)
+	(gr_line
+		(start 51.428244 66.965987)
+		(end 51.503445 67.147537)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1b6335f5-c033-42b0-aa30-78ca4b6a1cae")
+	)
+	(gr_line
+		(start -29.047613 -10.409196)
+		(end -29.21103 -10.300004)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "1e0f3a11-d563-4558-8b9a-6649fc5fa397")
+	)
+	(gr_line
+		(start 110.014888 47.590805)
+		(end 110.196467 47.515593)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "20e27af0-7854-41cf-ac8f-7904315a6549")
+	)
+	(gr_line
+		(start -15.246757 47.915987)
+		(end -15.171556 48.097537)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "27a48e43-89f7-4714-ab04-883d07a6e8f7")
+	)
+	(gr_line
+		(start 109.371554 67.147537)
+		(end 109.446755 66.965987)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "2d2a81e7-5d9c-40fc-9b0c-1d523181bfec")
+	)
+	(gr_line
+		(start 109.371555 10.202463)
+		(end 109.262381 10.039072)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "32205643-90be-403b-8887-76ac5a8ffe99")
+	)
+	(gr_line
+		(start 10.146755 10.234013)
+		(end 10.1875 10.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "323999d7-979f-48ad-ac92-75b338c72ff3")
+	)
+	(gr_line
+		(start 51.385092 49.526746)
+		(end 51.389907 66.773254)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "32b0ef66-023b-44bb-bd3e-31cef96299d8")
+	)
+	(gr_line
+		(start 104.684256 -9.815987)
+		(end 104.609055 -9.997538)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "334bfb18-3e6c-412c-bdb5-7c26744e158d")
+	)
+	(gr_line
+		(start 104.840804 9.147613)
+		(end 104.765591 8.966033)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3a3f1c2d-f5ed-4a0c-9c74-5dd0b225c926")
+	)
+	(gr_line
+		(start -29.534409 -9.816033)
+		(end -29.572752 -9.62327)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3b9bc2d8-9c2d-4484-b44c-4382d58c3043")
+	)
+	(gr_line
+		(start 118.971756 29.434013)
+		(end 118.896555 29.252463)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3c493497-17cc-4b5c-b21f-8875974b1fe1")
+	)
+	(gr_line
+		(start 51.751571 67.44988)
+		(end 51.914962 67.559054)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "3c828313-6b18-4d01-bdbc-474c84743c2a")
+	)
+	(gr_line
+		(start 104.725 8.675)
+		(end 104.722593 -9.623254)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "41817c78-ca55-4fa4-9b6c-ba8818219bb3")
+	)
+	(gr_line
+		(start 51.503445 67.147537)
+		(end 51.612619 67.310928)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4b15ffbc-2e23-4032-8852-f95c605f06d1")
+	)
+	(gr_line
+		(start -15.2875 30.575001)
+		(end -15.285094 47.723254)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "4b82ef29-ad15-4be9-9ee3-ecd58a536e55")
+	)
+	(gr_line
+		(start 104.499881 -10.160929)
+		(end 104.360928 -10.299882)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "511175f8-1582-4ce2-bded-11af289c19c8")
+	)
+	(gr_line
+		(start 10.071555 29.047538)
+		(end 9.962381 29.210929)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5159b0a7-51b7-4627-9d66-52386a15b968")
+	)
+	(gr_line
+		(start -28.575 -10.525)
+		(end -28.866033 -10.484408)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "54f324d4-1d73-4281-b3e3-cb7271dabcc3")
+	)
+	(gr_line
+		(start 110.38923 28.722751)
+		(end 110.196467 28.684408)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "554cc825-8b53-4daf-8f60-bb11fea82960")
+	)
+	(gr_line
+		(start 118.303487 28.765744)
+		(end 118.110754 28.727407)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "55a06034-d58a-45cf-bebe-0dff088a6fa2")
+	)
+	(gr_line
+		(start -29.210927 9.29988)
+		(end -29.047536 9.409054)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "55e34556-16e6-40c7-9dda-d97d88477f15")
+	)
+	(gr_line
+		(start 51.389907 66.773254)
+		(end 51.428244 66.965987)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5a4ffaa3-28c9-4329-9ab2-e7dfd717b509")
+	)
+	(gr_line
+		(start 118.648428 47.24988)
+		(end 118.78738 47.110928)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5e22f565-3901-4022-a8c2-52e46dd03c32")
+	)
+	(gr_line
+		(start 9.660037 29.459056)
+		(end 9.478486 29.534257)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5eceb46d-317b-4509-84ab-f33b14d4a763")
+	)
+	(gr_line
+		(start 10.1875 10.525)
+		(end 10.1875 28.575)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5fd1a2c8-7244-42e6-b1b3-926b7ad1f689")
+	)
+	(gr_line
+		(start -29.572752 -9.62327)
+		(end -29.575 8.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "5ffeee40-5458-4fc7-8b7a-fc2d030b4528")
+	)
+	(gr_line
+		(start 109.123427 67.449881)
+		(end 109.26238 67.310928)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "63a75a67-d04e-4685-b029-6d50501e86e9")
+	)
+	(gr_line
+		(start 104.609055 -9.997538)
+		(end 104.499881 -10.160929)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "643e9c69-feb2-4cca-bb8d-75dda2767340")
+	)
+	(gr_line
+		(start 109.851471 47.699997)
+		(end 110.014888 47.590805)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "654944e5-9b34-4589-97ed-530d013aa9bf")
+	)
+	(gr_line
+		(start -28.574999 9.524999)
+		(end 9.1875 9.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "69137c2b-4a9a-47c1-b155-e4177ea15893")
+	)
+	(gr_line
+		(start 108.487501 9.674999)
+		(end 105.62673 9.672751)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "6d90ccfc-c91f-413d-8f5e-5538b47026e4")
+	)
+	(gr_line
+		(start 109.4875 48.475)
+		(end 109.528092 48.183967)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "704c247b-33b6-4c8a-a7b1-65588c43a8ea")
+	)
+	(gr_line
+		(start 9.660037 9.640945)
+		(end 9.823428 9.75012)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7050a649-291a-4d62-8c3c-c3aec41435b0")
+	)
+	(gr_line
+		(start 105.433967 9.634408)
+		(end 105.252387 9.559196)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "70b57dd7-3c8e-42fc-b8c9-de3ca72cca22")
+	)
+	(gr_line
+		(start -14.92353 29.799997)
+		(end -15.062505 29.938971)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "734494f2-2519-4470-9965-7626f163e200")
+	)
+	(gr_line
+		(start 9.96238 9.889072)
+		(end 10.071554 10.052463)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7363ccea-c564-4af9-bf54-8af061d9a739")
+	)
+	(gr_line
+		(start 103.724999 -10.524999)
+		(end -28.575 -10.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "749d4c07-84f2-4e9e-a7e7-beb8b15858b8")
+	)
+	(gr_line
+		(start -15.062382 48.260928)
+		(end -14.923429 48.399881)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "759ead4b-cd02-42c5-876e-58a5abc30dd9")
+	)
+	(gr_line
+		(start 108.960036 67.559055)
+		(end 109.123427 67.449881)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "75a8fa42-a672-4abe-9100-e3df30e0b57b")
+	)
+	(gr_line
+		(start 119.0125 46.475)
+		(end 119.0125 29.725)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "76339c27-68ee-4fef-8fb7-562a39b82c84")
+	)
+	(gr_line
+		(start 9.823428 9.75012)
+		(end 9.96238 9.889072)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "76cc7054-388b-47ab-8798-547e9073e367")
+	)
+	(gr_line
+		(start 108.778488 9.715744)
+		(end 108.487501 9.674999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "77a9e30e-27ba-4842-9f7d-58403ce8a8b7")
+	)
+	(gr_line
+		(start 110.38923 47.47725)
+		(end 118.110754 47.472592)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "7a3d972b-bcde-47a5-865b-5ecb3cb576e1")
+	)
+	(gr_line
+		(start -28.866033 -10.484408)
+		(end -29.047613 -10.409196)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "834afed9-7f2b-4911-b41a-64f51af46f9f")
+	)
+	(gr_line
+		(start 118.971755 46.765987)
+		(end 119.0125 46.475)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8432e3fb-89c3-4405-933d-34d1bf66ca7a")
+	)
+	(gr_line
+		(start 104.765591 8.966033)
+		(end 104.725 8.675)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "84d9617b-efda-405b-8b73-c74700ff975b")
+	)
+	(gr_line
+		(start 109.446755 66.965987)
+		(end 109.485092 66.773254)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "872a533c-90c1-4f3a-b2ae-a265819a05a4")
+	)
+	(gr_line
+		(start 104.949996 9.311029)
+		(end 104.840804 9.147613)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "882d3c44-349c-4d48-b611-16dabd276085")
+	)
+	(gr_line
+		(start 118.896555 29.252463)
+		(end 118.787381 29.089072)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8affd78d-19da-4528-9773-9988309872d7")
+	)
+	(gr_line
+		(start -15.246909 30.283968)
+		(end -15.2875 30.575001)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8d45a53e-3938-454f-a5a8-02d80b4e9306")
+	)
+	(gr_line
+		(start 118.110754 47.472592)
+		(end 118.303487 47.434255)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8d942889-967b-4f71-8bfd-c4dccf3cdced")
+	)
+	(gr_line
+		(start 109.528092 48.183967)
+		(end 109.603305 48.002388)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8df71865-686f-472b-9cd8-5876947ea980")
+	)
+	(gr_line
+		(start 50.485754 48.627408)
+		(end 50.678487 48.665745)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "8e8d23f3-2995-4968-b807-5ac73909fa67")
+	)
+	(gr_line
+		(start 51.16238 48.989072)
+		(end 51.271554 49.152463)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9182127a-07db-4134-92d5-52d3f9b3a91a")
+	)
+	(gr_line
+		(start -29.047536 9.409054)
+		(end -28.865986 9.484255)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "93185fcf-934b-48fe-890f-07a738402d0e")
+	)
+	(gr_line
+		(start 104.360928 -10.299882)
+		(end 104.197537 -10.409056)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "94f791ba-c1fc-4933-a222-8a6f51624e6d")
+	)
+	(gr_line
+		(start -14.385771 29.577249)
+		(end -14.578534 29.615592)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "97b31f92-481a-4189-88cb-ce89c3e118f7")
+	)
+	(gr_line
+		(start 109.446756 10.384013)
+		(end 109.371555 10.202463)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "9f557308-1891-4d24-82d8-03ec811d0ae6")
+	)
+	(gr_line
+		(start 9.962381 29.210929)
+		(end 9.823428 29.349882)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a19c8e16-c7e4-4737-831d-7a6c95824d0a")
+	)
+	(gr_line
+		(start 109.485093 10.576746)
+		(end 109.446756 10.384013)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a7cf5ac6-b2c5-4026-a735-aa070c9f2b8e")
+	)
+	(gr_line
+		(start 118.485037 28.840944)
+		(end 118.303487 28.765744)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "a9bba1d4-5c1c-444a-82ba-568281076639")
+	)
+	(gr_line
+		(start 108.487499 67.675)
+		(end 108.778486 67.634256)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ab57691b-265f-497b-b062-7fc0ba7b3187")
+	)
+	(gr_line
+		(start 108.960038 9.790945)
+		(end 108.778488 9.715744)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ac1b569f-3026-4ea1-abb3-197d3d8c0655")
+	)
+	(gr_line
+		(start 109.603304 28.197613)
+		(end 109.528091 28.016033)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "aea44b15-9c42-4976-8d86-b9d6a8e69b94")
+	)
+	(gr_line
+		(start 109.4875 27.725)
+		(end 109.485093 10.576746)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b0ecd0fa-c0ed-4972-8ba1-b43c50c53ab4")
+	)
+	(gr_line
+		(start 108.778486 67.634256)
+		(end 108.960036 67.559055)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b146cdfe-99b7-42a3-b69d-d19bbe8d1dc5")
+	)
+	(gr_line
+		(start -15.062505 29.938971)
+		(end -15.171697 30.102388)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b2d12a5d-5922-4da1-8222-4577b18d67ce")
+	)
+	(gr_line
+		(start 119.0125 29.725)
+		(end 118.971756 29.434013)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b2de8a7f-d0cf-4952-a7df-a18451b601a7")
+	)
+	(gr_line
+		(start 104.015986 -10.484257)
+		(end 103.724999 -10.524999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b34e4ce8-fbea-49bf-9d73-62ae78b8c402")
+	)
+	(gr_line
+		(start -14.923429 48.399881)
+		(end -14.760038 48.509055)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b55f87d2-defa-45c6-883f-38e7b3772cb2")
+	)
+	(gr_line
+		(start -14.287501 48.625)
+		(end 50.485754 48.627408)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b65cc85b-dc52-4db8-a153-3fce474b30f0")
+	)
+	(gr_line
+		(start 109.262381 10.039072)
+		(end 109.123429 9.900119)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b7713146-16d4-4032-8531-bcf526ca7072")
+	)
+	(gr_line
+		(start 104.722593 -9.623254)
+		(end 104.684256 -9.815987)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b9188730-6ba1-4910-8a08-a5b077056036")
+	)
+	(gr_line
+		(start 109.528091 28.016033)
+		(end 109.4875 27.725)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "b91faa1f-7877-4b12-b4d1-bc41cbad604d")
+	)
+	(gr_line
+		(start -15.171556 48.097537)
+		(end -15.062382 48.260928)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "bc2ed711-4d2d-4511-b896-872ad8a93330")
+	)
+	(gr_line
+		(start 118.110754 28.727407)
+		(end 110.38923 28.722751)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "bf389dba-0945-4df0-a51a-c1c4fc57288a")
+	)
+	(gr_line
+		(start 52.096512 67.634255)
+		(end 52.387499 67.674999)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c099965c-c78f-46b9-a1d6-1e9ddb85f269")
+	)
+	(gr_line
+		(start 52.387499 67.674999)
+		(end 108.487499 67.675)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c228e013-b27b-4fa1-90d3-0a4e467ba427")
+	)
+	(gr_line
+		(start -29.350004 -10.161029)
+		(end -29.459196 -9.997613)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "c284ed1e-f792-42f2-838c-0fcf04258ce9")
+	)
+	(gr_line
+		(start -14.578534 29.615592)
+		(end -14.760114 29.690805)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "ca71fbfa-dba5-4a25-b4f2-49d9b6cb1eb8")
+	)
+	(gr_line
+		(start 109.712496 47.838971)
+		(end 109.851471 47.699997)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cb03c0a8-98bc-4e0e-8620-b97c3242fedd")
+	)
+	(gr_line
+		(start 50.678487 48.665745)
+		(end 50.860037 48.740945)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cc9208ae-41e2-4b4e-973b-d4383230016f")
+	)
+	(gr_line
+		(start 10.1875 28.575)
+		(end 10.146756 28.865987)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "cf628440-3f11-4e7e-995e-37f53ea73fd0")
+	)
+	(gr_line
+		(start 50.860037 48.740945)
+		(end 51.023428 48.85012)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d0a6a092-c21b-4b41-a30e-08d030c9fbf4")
+	)
+	(gr_line
+		(start 110.196467 28.684408)
+		(end 110.014887 28.609196)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d1515b27-48bd-48f4-a0f5-5fd1de7362ca")
+	)
+	(gr_line
+		(start 118.787381 29.089072)
+		(end 118.648428 28.950119)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d65f736d-55a2-4abe-af47-c4d5e897c2c6")
+	)
+	(gr_line
+		(start 51.023428 48.85012)
+		(end 51.16238 48.989072)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "d8b5b7e3-fc41-44a5-b8d9-d47dee76babd")
+	)
+	(gr_line
+		(start -29.534255 8.815987)
+		(end -29.459054 8.997537)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "da2dc7cd-2e83-4863-b67c-b253a5612688")
+	)
+	(gr_line
+		(start 51.346755 49.334013)
+		(end 51.385092 49.526746)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "da617508-5878-4995-aa1b-de45ace44e3b")
+	)
+	(gr_line
+		(start 109.485092 66.773254)
+		(end 109.4875 48.475)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "df639e95-540b-4b25-8004-1ea79e922338")
+	)
+	(gr_line
+		(start 9.1875 9.525)
+		(end 9.478487 9.565745)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e1e38e85-b95a-4008-a843-1ae7ce792a30")
+	)
+	(gr_line
+		(start 104.197537 -10.409056)
+		(end 104.015986 -10.484257)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e36dd3f9-8648-42c2-bc14-d121852e9222")
+	)
+	(gr_line
+		(start -14.578488 48.584256)
+		(end -14.287501 48.625)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e39f6125-f695-4684-b29f-f74263815648")
+	)
+	(gr_line
+		(start -29.459196 -9.997613)
+		(end -29.534409 -9.816033)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e41436a1-723e-4c91-8cd3-ffd9b7e5ad0c")
+	)
+	(gr_line
+		(start 10.146756 28.865987)
+		(end 10.071555 29.047538)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e63c8533-46ec-413a-8307-7effe48febca")
+	)
+	(gr_line
+		(start 9.478486 29.534257)
+		(end 9.187499 29.575)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e651b50e-6ff1-4d78-9a67-b9bb1de7a357")
+	)
+	(gr_line
+		(start 109.712496 28.361029)
+		(end 109.603304 28.197613)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e899b109-ddbb-4d5c-bee4-510553957cff")
+	)
+	(gr_line
+		(start 10.071554 10.052463)
+		(end 10.146755 10.234013)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e964fa55-027c-4027-8e27-bb3c6e1c8c55")
+	)
+	(gr_line
+		(start 51.271554 49.152463)
+		(end 51.346755 49.334013)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e9c17cb0-ec7a-4a34-9dde-daba8a9ba8d8")
+	)
+	(gr_line
+		(start 109.85147 28.500004)
+		(end 109.712496 28.361029)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "e9f22dd2-e558-49d9-9de4-45ee8161568b")
+	)
+	(gr_line
+		(start 51.612619 67.310928)
+		(end 51.751571 67.44988)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "efb392f0-1ffb-4c4a-bc71-d31f4574d40d")
+	)
+	(gr_line
+		(start 9.478487 9.565745)
+		(end 9.660037 9.640945)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f16647c4-9d71-49ca-80fc-b640284de546")
+	)
+	(gr_line
+		(start 118.78738 47.110928)
+		(end 118.896554 46.947537)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f1ebbfb9-b64a-4a23-8135-a8c871d83767")
+	)
+	(gr_line
+		(start 105.62673 9.672751)
+		(end 105.433967 9.634408)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f27580cf-7147-4914-8a4b-749b1b17c571")
+	)
+	(gr_line
+		(start -14.760038 48.509055)
+		(end -14.578488 48.584256)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f359c80e-30a5-4f7c-8427-46386ae0f203")
+	)
+	(gr_line
+		(start 109.603305 48.002388)
+		(end 109.712496 47.838971)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f7f032bb-5eb2-4e93-980e-da8d9963ab0d")
+	)
+	(gr_line
+		(start 118.303487 47.434255)
+		(end 118.485037 47.359055)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "Edge.Cuts")
+		(uuid "f895d36f-5675-4355-8a85-3bdd138e13f1")
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Mercury48")(type "KiCad")(uri "${KIPRJMOD}/mercury48.kicad_sym")(options "")(descr "Mercury 48 switch and controller symbols"))
+)

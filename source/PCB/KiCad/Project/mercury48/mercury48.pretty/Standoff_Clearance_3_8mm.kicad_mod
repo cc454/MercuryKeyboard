@@ -1,0 +1,62 @@
+(footprint "Standoff_Clearance_3_8mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "d9ec094b-0ec9-45d7-9ac0-2014b55902fe")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Standoff_Clearance_3_8mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9662c7b5-7d3f-4452-9099-2830d22394c1")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "eb809f22-87be-465b-ae1c-1b180ed5342a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "46cdbedf-8961-407a-91ad-f8d488b7496d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(pad "" np_thru_hole circle
+		(at 0 0)
+		(size 3.8 3.8)
+		(drill 3.8)
+		(layers "F&B.Cu" "*.Mask")
+		(uuid "4f92c2ab-ac23-4a15-b6ba-3b82aebd1488")
+	)
+	(embedded_fonts no)
+)
