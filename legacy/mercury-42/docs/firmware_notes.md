@@ -4,7 +4,7 @@
 
 ## Flashing Firmware For Wireless Builds
 - See [the ZMK documentation on how to flash](https://zmk.dev/docs/user-setup#flashing-uf2-files) the firmware binaries to your keyboard.
-- The default firmware binary files [are located here](/Firmware/), and are named **zmk_left.uf2** and **zmk_right.uf2**.
+- The default firmware binary files [are located here](../firmware/), and are named **zmk_left.uf2** and **zmk_right.uf2**.
 
  
 
@@ -32,7 +32,7 @@ To achieve these goals, we use several combos
 1. `H` + `J` -> `Menu Key` (opens the context menu, similar to `Right Click` in Windows)
 1. `Q` + `W` + `E` -> activate `System Layer` for the next keypress
 
-![keymap](/images/keymap.png)
+![keymap](../images/keymap.png)
 
 
 

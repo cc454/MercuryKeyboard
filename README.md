@@ -1,33 +1,18 @@
-# Mercury
+# Mercury 48
 
-Mercury is a row staggered keyboard with 42 keys that kind of looks like a pair of wings. It is primarily designed as a split, wireless, low-profile keyboard. Other build configurations are also possible, but full feature parity is not guaranteed. If you are looking for a 40% keyboard with thumb keys and a conventional row staggered layout, then Mercury might be for you.
+Mercury 48 is a low-profile, wireless split keyboard based on [Jmding8's Mercury](https://github.com/jmding8/MercuryKeyboard). Each half has three staggered rows of seven keys and three thumb keys. The halves can sit together along the original stepped seam or be used apart.
 
-With MBK keycaps, Mercury is 19mm thick from table to typing-surface. Its batteries are fully enclosed and protected inside the case of the keyboard. Default firmware is pre-compiled with a keymap that I personally use exclusively and on a daily basis.
+The prototype is designed for Kailh Choc V1 switches and two nice!nano v2-compatible nRF52840 controllers. The left half is planned as the ZMK central and connects to the computer over Bluetooth.
 
-![mercury](/images/split_wireless.jpg)
+| What you want to do | Where to start |
+| --- | --- |
+| Inspect or edit the board | [KiCad projects and hardware notes](hardware/) |
+| Review the files for a prototype PCB order | [Fabrication files and board thicknesses](fabrication/prototype-v1.3/) |
+| Set up the ZMK hardware configuration | [Matrix and GPIO assignments](hardware/README.md#matrix-for-zmk) |
+| Find the original 42-key design | [Archived Mercury 42](legacy/mercury-42/) |
 
-## Resources
-1. [Bill of materials](/text/bill_of_materials.md)
-1. [Build guide](/text/build_guide.md)
-1. [Manufacturing notes](/text/manufacturing_notes.md)
-1. [Firmware and keymap notes](/text/firmware_notes.md)
+## Prototype status
 
-## Alternative Configurations
+Both logic schematics and all six boards passed KiCad checks. A physical build is still needed to verify controller and battery clearance, fit at the seam, and wireless operation. The 48-key ZMK firmware and keymap are pending. The archive contains the firmware and case files for the original 42-key keyboard.
 
-* MX-style, full-height switches
-* USB wired
-* Monoblock, aka non-split
-
-1. Split, wired, full-height
-![mercury](/images/split_wired.jpg)
-
-1. Monoblock, wireless, low-profile
-![mercury](/images/merged_wireless.jpg)
-
-1. Monoblock, wired, low-profile
-![mercury](/images/merged_wired.jpg)
-
-## To-Do
-
-1. Upload ZMK source.
-2. Merge shield into ZMK main.
+[MIT license](LICENSE)

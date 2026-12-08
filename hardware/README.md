@@ -1,0 +1,46 @@
+# Mercury 48 wireless prototype
+
+This revision extends the original Mercury at 19.05 mm pitch by three outer keys per half. The original row stagger, 42 switch centers, thumb positions, and mating contours carry over. The assembled plate profile is about 283 mm wide with a nominal 0.10 mm seam. The logic PCBs sit slightly behind the plate and base edges.
+
+Open the `.kicad_pro` file for the part you want to edit. Each project loads its local footprint libraries.
+
+| Part | Left KiCad project | Right KiCad project | Thickness |
+| --- | --- | --- | --- |
+| Logic | [left-logic](left-logic.kicad_pro) | [right-logic](right-logic.kicad_pro) | 1.6 mm |
+| Switch plate | [left-plate](left-plate.kicad_pro) | [right-plate](right-plate.kicad_pro) | 1.2 mm |
+| Base | [left-base](left-base.kicad_pro) | [right-base](right-base.kicad_pro) | 1.2 mm |
+
+Each piece has its own closed manufacturing outline and drill set. The logic boards have independently routed matrices. The former TRRS jacks, their breakout tabs, and the electrical and mechanical bridges between halves have been removed. The two controller footprints move one key pitch outward to keep the USB-C ports accessible. The reset switches move 1 mm inward for PCB edge clearance.
+
+## Switch and mounting hardware
+
+- Use 48 Kailh Choc V1 (PG1350) switches. The pads retain Mercury's original Choc coordinates and 1.5 mm plated switch drills. Solder switches directly or fit optional Mill-Max sockets as described in the original build guide. The unused MX and Alps drills were removed from the new footprint because the legacy combination footprint put several drills through one another. [Original switch assembly](../legacy/mercury-42/docs/build_guide.md#switches)
+- Each half has eight registered M2 standoff positions, retaining the original six and adding two beside the new outer column. The plate and base have 2.3 mm non-plated M2 clearance holes. The logic board uses 3.8 mm non-plated pass-through holes for the original style of standoff body, up to 3.5 mm diameter. Use the original 7 mm Choc standoff height as the prototype starting point. [Original bill of materials](../legacy/mercury-42/docs/bill_of_materials.md)
+- The battery bays are 9.19 mm wide in CAD, narrowed to give the switch pads and drill holes clearance. Use one protected 1S cell per half. A pack no wider than 8.5 mm and no longer than 42 mm, including its wrap and leads, is a starting envelope for a dry fit. The two pad pairs on each half are alternative locations for the same supply.
+- The controller footprint follows Mercury's overmount pin geometry and the published nice!nano v2 pinout. Compare the actual clone's B+, GND, RESET, P0.08, connector body, and antenna position before soldering. Fit the switch pins or sockets and the controller together before choosing the shortest practical header stack. [nice!nano v2 pinout](https://nicekeyboards.com/docs/nice-nano/pinout-schematic) · [Original controller mounting](../legacy/mercury-42/docs/build_guide.md#controller-board-header-pins)
+
+## Matrix for ZMK
+
+Each half has a 3 × 8 matrix, including the electrical thumb column. Switch pad 2 connects to the column, and the diode cathode connects to the row. Use `col2row` scanning. Number the columns independently on each half, then use the matrix map to join the 48 returned positions in ZMK. The left half is the planned central and the right half is the peripheral. This is the hardware map for a future 48-key ZMK configuration.
+
+| Matrix line | Left GPIO | Right GPIO |
+| --- | --- | --- |
+| ROW0 | P0.22 | P0.11 |
+| ROW1 | P0.20 | P1.00 |
+| ROW2 | P0.17 | P0.24 |
+| COL0 | P0.08 | P0.31 |
+| COL1 | P0.31 | P0.29 |
+| COL2 | P0.29 | P0.02 |
+| COL3 | P0.02 | P1.15 |
+| COL4 | P1.15 | P1.13 |
+| COL5 | P1.13 | P1.11 |
+| COL6 | P1.11 | P0.08 |
+| COL7 (thumb) | P0.06 | P0.06 |
+
+[matrix.csv](matrix.csv) gives the switch and diode references, matrix addresses, and original KiCad coordinates in millimeters. Physical row and index columns are zero-based.
+
+## Verification and fabrication
+
+KiCad 9.0.2 ERC passed both schematics. DRC passed all six boards, with no open nets or schematic-to-board mismatches on the logic boards. CAD checks counted 24 switch placements and 24 corresponding plate cutouts per half, aligned all eight mounting holes across each stack, and found no overlap between joined pieces. The front-facing plate and base seam is about 0.10 mm in CAD. Verify the fit on real milled parts, since router tolerances and the actual clone can affect assembly. There has been no physical assembly or wireless test.
+
+[Prototype fabrication files](../fabrication/prototype-v1.3/) contain one Gerber and drill archive per piece. Select the thickness from the table above when ordering. The separate BOM and bottom placement files cover the 24 diodes on each logic half. They use KiCad's unmirrored X coordinates and should be checked against the assembler's bottom-side preview. The [original 42-key fabrication files](../legacy/mercury-42/pcb/v1.2/) are in the archive.
