@@ -378,6 +378,11 @@
 			(uuid "c00cbf51-7b0c-4a70-a0fc-f0db71262260")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -637,6 +642,11 @@
 			(uuid "c00cbf51-7b0c-4a70-a0fc-f0db71262260")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -896,6 +906,11 @@
 			(uuid "d0cad052-2bc6-499d-beea-49899caa4c62")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -1155,6 +1170,11 @@
 			(uuid "481b6f3f-7b3a-4005-b65c-a12afe9bcdd2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -1414,6 +1434,11 @@
 			(uuid "ea0db080-ce56-4961-b652-36ed27937a38")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -1673,6 +1698,11 @@
 			(uuid "c9a179c9-796d-4d55-a9a6-36e1c7d1f1d2")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -1932,6 +1962,11 @@
 			(uuid "bb845029-9295-4f17-9a85-b4866b4627dc")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -2191,6 +2226,11 @@
 			(uuid "8b304054-1fa6-4839-818f-641d67602c4f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -2450,6 +2490,11 @@
 			(uuid "8b304054-1fa6-4839-818f-641d67602c4f")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -2709,6 +2754,11 @@
 			(uuid "781f694a-5637-4108-a575-ec749187ffcb")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -2968,6 +3018,11 @@
 			(uuid "77e30be9-c130-4574-876c-1979967591b1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -3227,6 +3282,11 @@
 			(uuid "ae64fe45-760f-44d9-a60f-c51c654d70ae")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -3486,6 +3546,11 @@
 			(uuid "f737bd76-ecbb-4496-a224-4021b10bcfd5")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -3745,6 +3810,11 @@
 			(uuid "ddd4f0cb-dcac-4ef2-a60e-4f47ce0e1a26")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -4004,6 +4074,11 @@
 			(uuid "ce4c7272-0ac9-4d82-90eb-3ebacce849a1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -4263,6 +4338,11 @@
 			(uuid "ce4c7272-0ac9-4d82-90eb-3ebacce849a1")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -4522,6 +4602,11 @@
 			(uuid "2a36214f-5af0-48fe-81b1-8c4ef277e7e0")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -4781,6 +4866,11 @@
 			(uuid "967300e5-3d7b-4cb4-a1b0-44f609bab90b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -5040,6 +5130,11 @@
 			(uuid "92c327e3-71ff-414b-ac38-7bf4658db3b6")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -5299,6 +5394,11 @@
 			(uuid "292c2ddf-6e84-478a-b31e-b3b385313efe")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -5558,6 +5658,11 @@
 			(uuid "6f12ff91-b345-4f4f-87ae-8df47409d44b")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -5817,6 +5922,11 @@
 			(uuid "c78baa30-89f2-470e-9573-bb9c1cee5bdc")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -6076,6 +6186,11 @@
 			(uuid "e7d5a57c-4c7c-492d-bdb9-4d3eb06a07e3")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:Choc_V1_MillMax"
 		(layer "F.Cu")
@@ -6335,6 +6450,11 @@
 			(uuid "cbe4eecd-cc37-4075-98e1-d89163b26cb4")
 		)
 		(embedded_fonts no)
+		(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+			(offset (xyz 0 0 0))
+			(scale (xyz 1 1 1))
+			(rotate (xyz 0 0 180))
+		)
 	)
 	(footprint "mercury48:NiceNano_V2_Overmount"
 		(layer "F.Cu")

@@ -252,4 +252,9 @@
 		(uuid "fee9973d-66ce-442c-aa46-5b9f369e3107")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 180))
+	)
 )
