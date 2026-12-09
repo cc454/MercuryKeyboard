@@ -1,6 +1,6 @@
-# Mercury 48 prototype v1.3 fabrication
+# Mercury 48 prototype v1.4 fabrication
 
-Each archive contains Gerbers and drill files for one standalone board. Select the thickness for each piece when ordering.
+This revision matches the [approved 48-key layout](../../hardware/layout.kle.json). Each archive contains Gerbers and drill files for one standalone board. Select the thickness for each piece when ordering.
 
 | Part | Left | Right | Thickness |
 | --- | --- | --- | --- |
