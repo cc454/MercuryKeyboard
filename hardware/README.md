@@ -1,6 +1,6 @@
 # Mercury 48 wireless prototype
 
-The [approved Keyboard Layout Editor file](layout.kle.json) defines all 48 switch positions. Each half has three rows of seven keys and three thumb keys at a 19.05 mm pitch. The home row steps ¼u right from the top row, and the bottom row steps ½u left from home. The joined plate profile is about 278 mm wide with a nominal 0.10 mm stepped seam. Switch centers across the seam are one pitch apart in every row.
+The approved layout is available as a [Keyboard Layout Editor JSON file](layout.kle.json) and an [SVG preview](layout.svg). Each half has three rows of seven keys and three thumb keys at a 19.05 mm pitch. The home row steps ¼u right from the top row, and the bottom row steps ½u left from home. The joined plate profile is about 278 mm wide with a nominal 0.10 mm stepped seam. Switch centers across the seam are one pitch apart in every row.
 
 Open the `.kicad_pro` file for the part you want to edit. Each project loads its local footprint libraries.
 
