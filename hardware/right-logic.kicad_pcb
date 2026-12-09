@@ -6910,7 +6910,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "193759fc-d0bd-4616-93ea-add8faa46798")
-		(at 123.825 -2.5)
+		(at 123.825 -4.0)
 		(property "Reference" "H1"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -6971,7 +6971,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "452e2a78-365f-46ee-9da5-701bef415aad")
-		(at 195.2625 40.6)
+		(at 176.2125 41.0)
 		(property "Reference" "H6"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7032,7 +7032,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "af78ee3a-6f95-47f0-ae02-ab7aaa046616")
-		(at 128.5875 47.625)
+		(at 119.5 47.5)
 		(property "Reference" "H2"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7093,7 +7093,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "b025ae65-3d8c-4084-af86-5dff7cc7671b")
-		(at 219.075 -2.5)
+		(at 219.075 -3.0)
 		(property "Reference" "H7"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7154,7 +7154,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "bdddc829-3820-465e-aad5-72a867252d1a")
-		(at 157.1625 47.625)
+		(at 147.6375 50.0)
 		(property "Reference" "H3"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7215,7 +7215,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "e02b0a78-17d2-4e13-a887-137bd1f02405")
-		(at 200.025 -2.5)
+		(at 185.7375 11.25)
 		(property "Reference" "H5"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7276,7 +7276,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "e31a1c2a-6288-4fe6-96ff-4254ebfbb8f6")
-		(at 214.3125 40.6)
+		(at 214.3125 39.5)
 		(property "Reference" "H8"
 			(at 0 0 0)
 			(layer "F.SilkS")
@@ -7337,7 +7337,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "e536cdd6-a3e7-45d9-a632-4e322214495b")
-		(at 166.6875 9.525)
+		(at 147.6375 20.0)
 		(property "Reference" "H4"
 			(at 0 0 0)
 			(layer "F.SilkS")
