@@ -1,0 +1,253 @@
+(footprint "Choc_V1_MillMax_BatteryClearance_BayRelief"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -2.2 1.8 0)
+		(layer "B.SilkS")
+		(hide yes)
+		(uuid "8c35041c-23dd-480a-b5c3-668ada687d55")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left mirror)
+		)
+	)
+	(property "Value" "Choc_V1_MillMax"
+		(at 0 7.9375 180)
+		(layer "Dwgs.User")
+		(uuid "92f663ae-c7ac-456e-9879-0c0c48dd94d8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d1fb2448-466f-42a3-9b55-b0fd1b49d10d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7cad2cf6-a6cc-4667-b2d4-fa96d4573dc5")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -9.525 -9.525)
+		(end 9.525 -9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "0fb2004c-e646-46dd-a4ec-59475dc84974")
+	)
+	(fp_line
+		(start -9.525 9.525)
+		(end -9.525 -9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "3e3c8866-6e54-4a48-a82e-a3b65ffae7f3")
+	)
+	(fp_line
+		(start 9.525 -9.525)
+		(end 9.525 9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "98d2bd1e-4853-4d97-ada3-57eb34614f7b")
+	)
+	(fp_line
+		(start 9.525 9.525)
+		(end -9.525 9.525)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "Dwgs.User")
+		(uuid "74c84d48-0056-43b5-8ea3-3e7f0c91dfd4")
+	)
+	(fp_line
+		(start -7 -7)
+		(end -7 -6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f34718be-877e-4cdb-9b77-708e5aa89c36")
+	)
+	(fp_line
+		(start -7 -7)
+		(end -6 -7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3d1ae694-941b-4148-9e6e-418d81662307")
+	)
+	(fp_line
+		(start -7 7)
+		(end -7 6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "cb23d985-ab75-48b1-b45b-e802d0e7d3b0")
+	)
+	(fp_line
+		(start -7 7)
+		(end -6 7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e0340353-3eb5-4203-9481-ab5b037457d7")
+	)
+	(fp_line
+		(start 2.3 5.7)
+		(end 2.3 6.7)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a4da44eb-7bf8-475c-9ac9-dfc2ad3307e3")
+	)
+	(fp_line
+		(start 2.3 5.7)
+		(end 6.4 5.7)
+		(stroke
+			(width 0.04)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6c694dc1-8b77-4314-a925-eacc53e9f815")
+	)
+	(fp_line
+		(start 6 -7)
+		(end 7 -7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "dc0515c8-9db5-4066-bb82-5182bc0be11e")
+	)
+	(fp_line
+		(start 6 7)
+		(end 7 7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e863d84c-2869-4c49-98dc-7c859ada9a56")
+	)
+	(fp_line
+		(start 7 -7)
+		(end 7 -6)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1105af9d-996a-40ef-a40b-a78bc80ddfe1")
+	)
+	(fp_line
+		(start 7 6)
+		(end 7 7)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "936dc519-ba95-44bd-a874-4f775ae1d823")
+	)
+	(fp_text user "SOD123"
+		(at 4.35 6.25 0)
+		(layer "F.Fab")
+		(uuid "7d9aaa17-c38a-42bf-8854-bf5b9fea5a30")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "KaiSocMx-MxAlpsChoc"
+		(at -0.1 0.8 0)
+		(layer "F.Fab")
+		(uuid "aa875dfc-8d8d-4a51-866e-d624b574714c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "" np_thru_hole circle
+		(at -5.5 0 228.1)
+		(size 1.9 1.9)
+		(drill 1.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "1f8db809-b367-4ccb-aede-f4d0caea2d1b")
+	)
+	(pad "" np_thru_hole circle
+		(at 5.5 0 228.1)
+		(size 1.9 1.9)
+		(drill 1.9)
+		(layers "*.Cu" "*.Mask")
+		(uuid "42868bae-96b9-49e5-aa36-de1b4c0e0496")
+	)
+	(pad "1" thru_hole circle
+		(at -5 3.8 180)
+		(size 2.2 2.2)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8a436ff5-f87b-4f67-8c11-d3a60cf07760")
+	)
+	(pad "2" thru_hole oval
+		(at 0 5.9 180)
+		(size 2.2 1.8)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fee9973d-66ce-442c-aa46-5b9f369e3107")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/Kailh_Choc_V1.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 180))
+	)
+)
