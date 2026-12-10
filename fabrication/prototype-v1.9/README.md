@@ -12,7 +12,7 @@ The left H5 and right H4 standoff holes align across the logic PCB, switch plate
 
 Before fitting SW8 on the left and SW31 on the right, clip the plastic side locating peg on the right as seen from the key side (+X in KiCad). Confirm battery and USB-C plug fit with your chosen parts. [Hardware and assembly notes](../../hardware/README.md#switch-and-mounting-hardware)
 
-Each half uses 24 bottom-side diodes. Use the v1.9 placement files for this revision.
+Each half uses 24 bottom-side diodes. Use the v1.9 placement files for this revision. The [complete bill of materials](../../hardware/BOM.md) covers the rest of the build.
 
 - Left logic PCB [BOM](../prototype-v1.4/left-logic-diode-bom.csv) · [Placement](left-logic-diode-placement.csv)
 - Right logic PCB [BOM](../prototype-v1.4/right-logic-diode-bom.csv) · [Placement](right-logic-diode-placement.csv)
