@@ -203,7 +203,7 @@
 	(footprint "mercury48:M2_Clearance_2_3mm"
 		(layer "F.Cu")
 		(uuid "afa18f2b-9b7c-4c2b-87f9-c3c894fa25b9")
-		(at 147.6375 20.0)
+		(at 147.6375 21.9425)
 		(property "Reference" "H4"
 			(at 0 0 0)
 			(layer "F.SilkS")
