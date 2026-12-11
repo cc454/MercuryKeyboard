@@ -8,7 +8,7 @@ The prototype is designed for Kailh Choc V1 switches and two nice!nano v2-compat
 | --- | --- |
 | Inspect or edit the board | [KiCad projects and hardware notes](hardware/) |
 | Source parts for the build | [Mercury 48 bill of materials](hardware/BOM.md) |
-| Review the files for a prototype PCB order | [Fabrication files and board thicknesses](fabrication/prototype-v1.9/) |
+| Review the files for a prototype PCB order | [Fabrication files and board thicknesses](fabrication/prototype-v1.10/) |
 | Set up the ZMK hardware configuration | [Matrix and GPIO assignments](hardware/README.md#matrix-for-zmk) |
 | Find the original 42-key design | [Archived Mercury 42](legacy/mercury-42/) |
 

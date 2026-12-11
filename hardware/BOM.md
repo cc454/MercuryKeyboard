@@ -1,4 +1,4 @@
-# Mercury 48 v1.9 bill of materials
+# Mercury 48 v1.10 bill of materials
 
 Quantities cover one complete wireless keyboard.
 
@@ -13,8 +13,9 @@ Quantities cover one complete wireless keyboard.
 | 2 | Controllers | nice!nano v2-compatible nRF52840, one per half |
 | 4 | Controller header strips | Ten pins per strip, two strips per controller |
 | 2 | Reset switches | YD-3414, one per half |
+| 2 | Battery power switches | TRU COMPONENTS 1386941 YSS-1203, 2 mm actuator, one per half. [Conrad item 1565760](https://www.conrad.ch/de/p/tru-components-1386941-yss-1203-schiebeschalter-6-v-dc-0-3-a-2-x-aus-ein-1-st-1565760.html) |
 | 2 | Batteries | Protected 1S LiPo, one per half. Check the wrapped pack and wire exit against the bay dimensions. |
 | 16 | Standoffs | M2, 7 mm long, body up to 3.5 mm diameter |
 | 32 | Screws | M2, two per standoff. Check screw length against the chosen standoffs. |
 
-The board archives and diode assembly files are in the [v1.9 fabrication folder](../fabrication/prototype-v1.9/). See the [hardware notes](README.md#switch-and-mounting-hardware) for switch prep, battery fit, and controller clearance.
+The board archives and diode assembly files are in the [v1.10 fabrication folder](../fabrication/prototype-v1.10/). See the [hardware notes](README.md#switch-and-mounting-hardware) for switch prep, battery fit, and controller clearance.
