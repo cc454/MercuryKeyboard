@@ -7102,7 +7102,7 @@
 	(footprint "mercury48:Standoff_Clearance_3_8mm"
 		(layer "F.Cu")
 		(uuid "623fc465-eec4-474e-94c0-47f72010d43c")
-		(at 26 9.525)
+		(at 20 28.575)
 		(property "Reference" "H3"
 			(at 0 0 0)
 			(layer "F.SilkS")
