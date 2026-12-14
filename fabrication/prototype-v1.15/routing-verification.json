@@ -1,0 +1,208 @@
+{
+  "left": {
+    "regular_diodes": 24,
+    "direct_via_free_switch_connections": 24,
+    "trace_segments": 342,
+    "total_trace_length_mm": 1698.862,
+    "trace_width_mm": 0.25,
+    "vias": 13,
+    "minimum_via_to_pad_opening_mm": 0.4426,
+    "via_locations": [
+      {
+        "x_mm": 51.6036,
+        "y_mm": 20.7795,
+        "net": "/COL6",
+        "pad_opening_gap_mm": 2.3987
+      },
+      {
+        "x_mm": 22.9123,
+        "y_mm": 15.154,
+        "net": "/VBAT",
+        "pad_opening_gap_mm": 0.8447
+      },
+      {
+        "x_mm": 33.531,
+        "y_mm": 26.7623,
+        "net": "/GND",
+        "pad_opening_gap_mm": 0.5027
+      },
+      {
+        "x_mm": 32.2177,
+        "y_mm": 11.4779,
+        "net": "/COL2",
+        "pad_opening_gap_mm": 0.6067
+      },
+      {
+        "x_mm": 42.175,
+        "y_mm": 12.9654,
+        "net": "/COL4",
+        "pad_opening_gap_mm": 2.6243
+      },
+      {
+        "x_mm": 101.8302,
+        "y_mm": 24.5211,
+        "net": "/COL5",
+        "pad_opening_gap_mm": 0.4426
+      },
+      {
+        "x_mm": 101.5276,
+        "y_mm": 5.893,
+        "net": "/ROW0",
+        "pad_opening_gap_mm": 3.2743
+      },
+      {
+        "x_mm": 97.7474,
+        "y_mm": 59.9718,
+        "net": "/ROW0",
+        "pad_opening_gap_mm": 0.9808
+      },
+      {
+        "x_mm": 97.7474,
+        "y_mm": 21.9353,
+        "net": "/ROW1",
+        "pad_opening_gap_mm": 0.9589
+      },
+      {
+        "x_mm": 86.7736,
+        "y_mm": 24.4631,
+        "net": "/ROW1",
+        "pad_opening_gap_mm": 2.652
+      },
+      {
+        "x_mm": 86.0176,
+        "y_mm": 60.95,
+        "net": "/ROW1",
+        "pad_opening_gap_mm": 1.6801
+      },
+      {
+        "x_mm": 35.9702,
+        "y_mm": 40.295,
+        "net": "/ROW2",
+        "pad_opening_gap_mm": 0.78
+      },
+      {
+        "x_mm": 23.5805,
+        "y_mm": 7.7851,
+        "net": "/COL0",
+        "pad_opening_gap_mm": 1.8717
+      }
+    ],
+    "exported_mask_minimum_gaps_mm": {
+      "F_Mask": 0.4426,
+      "B_Mask": 0.4426
+    },
+    "assembly_placements_verified": 24
+  },
+  "right": {
+    "regular_diodes": 24,
+    "direct_via_free_switch_connections": 24,
+    "trace_segments": 378,
+    "total_trace_length_mm": 1714.762,
+    "trace_width_mm": 0.25,
+    "vias": 16,
+    "minimum_via_to_pad_opening_mm": 0.3492,
+    "via_locations": [
+      {
+        "x_mm": 183.9114,
+        "y_mm": 8.0291,
+        "net": "/GND",
+        "pad_opening_gap_mm": 1.4815
+      },
+      {
+        "x_mm": 187.25,
+        "y_mm": 32.1292,
+        "net": "/GND",
+        "pad_opening_gap_mm": 0.3492
+      },
+      {
+        "x_mm": 187.7272,
+        "y_mm": 22.8338,
+        "net": "/GND",
+        "pad_opening_gap_mm": 1.1137
+      },
+      {
+        "x_mm": 179.0445,
+        "y_mm": 45.6342,
+        "net": "/ROW2",
+        "pad_opening_gap_mm": 2.6759
+      },
+      {
+        "x_mm": 135.7304,
+        "y_mm": 59.9718,
+        "net": "/ROW1",
+        "pad_opening_gap_mm": 1.0903
+      },
+      {
+        "x_mm": 135.6909,
+        "y_mm": 21.3789,
+        "net": "/ROW1",
+        "pad_opening_gap_mm": 1.3556
+      },
+      {
+        "x_mm": 173.1038,
+        "y_mm": 21.875,
+        "net": "/ROW1",
+        "pad_opening_gap_mm": 0.7062
+      },
+      {
+        "x_mm": 168.6696,
+        "y_mm": 7.5318,
+        "net": "/ROW0",
+        "pad_opening_gap_mm": 1.7992
+      },
+      {
+        "x_mm": 163.4623,
+        "y_mm": 60.95,
+        "net": "/ROW0",
+        "pad_opening_gap_mm": 2.6126
+      },
+      {
+        "x_mm": 168.1453,
+        "y_mm": 17.8762,
+        "net": "/ROW0",
+        "pad_opening_gap_mm": 1.5506
+      },
+      {
+        "x_mm": 186.4465,
+        "y_mm": 20.4216,
+        "net": "/COL5",
+        "pad_opening_gap_mm": 2.318
+      },
+      {
+        "x_mm": 133.0363,
+        "y_mm": 27.7768,
+        "net": "/COL2",
+        "pad_opening_gap_mm": 3.5052
+      },
+      {
+        "x_mm": 159.9691,
+        "y_mm": 7.3067,
+        "net": "/COL1",
+        "pad_opening_gap_mm": 2.4308
+      },
+      {
+        "x_mm": 155.5365,
+        "y_mm": 6.7425,
+        "net": "/COL1",
+        "pad_opening_gap_mm": 1.8233
+      },
+      {
+        "x_mm": 168.4923,
+        "y_mm": 0.7577,
+        "net": "/COL0",
+        "pad_opening_gap_mm": 0.7323
+      },
+      {
+        "x_mm": 190.4547,
+        "y_mm": 12.2047,
+        "net": "/VBAT",
+        "pad_opening_gap_mm": 2.1922
+      }
+    ],
+    "exported_mask_minimum_gaps_mm": {
+      "F_Mask": 0.7028,
+      "B_Mask": 0.3458
+    },
+    "assembly_placements_verified": 24
+  }
+}

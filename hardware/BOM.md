@@ -1,4 +1,4 @@
-# Mercury 48 v1.14 bill of materials
+# Mercury 48 v1.15 bill of materials
 
 Quantities cover one complete wireless keyboard.
 
@@ -18,4 +18,6 @@ Quantities cover one complete wireless keyboard.
 | 16 | Standoffs | M2, 7 mm long, body up to 3.5 mm diameter |
 | 32 | Screws | M2, two per standoff. Check screw length against the chosen standoffs. |
 
-The board archives and diode assembly files are in the [v1.14 fabrication folder](../fabrication/prototype-v1.14/). See the [hardware notes](README.md#switch-and-mounting-hardware) for switch prep, battery fit, and controller clearance.
+The board archives and diode assembly files are in the [v1.15 fabrication folder](../fabrication/prototype-v1.15/). See the [hardware notes](README.md#switch-and-mounting-hardware) for switch prep, battery fit, and controller clearance.
+
+Use the v1.15 diode placement files with the v1.15 logic boards: all diode positions changed and their CAD rotation is now 180° on the bottom layer. The diode part and quantities are unchanged.
