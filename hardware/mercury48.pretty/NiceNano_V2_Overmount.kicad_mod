@@ -96,7 +96,7 @@
 		(at -15.24 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -107,7 +107,7 @@
 		(at -12.7 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -118,7 +118,7 @@
 		(at -10.16 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -129,7 +129,7 @@
 		(at -7.62 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -140,7 +140,7 @@
 		(at -5.08 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -151,7 +151,7 @@
 		(at -2.54 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -162,7 +162,7 @@
 		(at 0 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -173,7 +173,7 @@
 		(at 2.54 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -184,7 +184,7 @@
 		(at 5.08 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -195,7 +195,7 @@
 		(at 7.62 7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 0.32)
+			(offset 0 0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -206,7 +206,7 @@
 		(at 7.62 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -217,7 +217,7 @@
 		(at 5.08 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -228,7 +228,7 @@
 		(at 2.54 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -239,7 +239,7 @@
 		(at 0 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -250,7 +250,7 @@
 		(at -2.54 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -261,7 +261,7 @@
 		(at -5.08 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -272,7 +272,7 @@
 		(at -7.62 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -283,7 +283,7 @@
 		(at -10.16 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -294,7 +294,7 @@
 		(at -12.7 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
@@ -305,7 +305,7 @@
 		(at -15.24 -7.62)
 		(size 1.55 1.95)
 		(drill 1.05
-			(offset 0 -0.32)
+			(offset 0 -0.2)
 		)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)

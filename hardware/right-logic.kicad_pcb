@@ -2518,7 +2518,7 @@
 		)
 		(pad "2" thru_hole oval
 			(at 0 5.9 180)
-			(size 2.2 1.8)
+			(size 2.2 1.86)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -2774,7 +2774,7 @@
 		)
 		(pad "2" thru_hole oval
 			(at 0 5.9 180)
-			(size 2.2 1.8)
+			(size 2.2 1.86)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -3044,7 +3044,7 @@
 		)
 		(pad "2" thru_hole oval
 			(at 0 5.9 180)
-			(size 2.2 1.8)
+			(size 2.2 1.86)
 			(drill 1.5)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6660,7 +6660,7 @@
 			(at -15.24 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6672,7 +6672,7 @@
 			(at -12.7 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6684,7 +6684,7 @@
 			(at -10.16 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6696,7 +6696,7 @@
 			(at -7.62 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6708,7 +6708,7 @@
 			(at -5.08 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6720,7 +6720,7 @@
 			(at -2.54 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6732,7 +6732,7 @@
 			(at 0 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6744,7 +6744,7 @@
 			(at 2.54 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6756,7 +6756,7 @@
 			(at 5.08 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6768,7 +6768,7 @@
 			(at 7.62 7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 0.32)
+				(offset 0 0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6780,7 +6780,7 @@
 			(at 7.62 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6792,7 +6792,7 @@
 			(at 5.08 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6804,7 +6804,7 @@
 			(at 2.54 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6816,7 +6816,7 @@
 			(at 0 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6828,7 +6828,7 @@
 			(at -2.54 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6840,7 +6840,7 @@
 			(at -5.08 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6852,7 +6852,7 @@
 			(at -7.62 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6864,7 +6864,7 @@
 			(at -10.16 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6876,7 +6876,7 @@
 			(at -12.7 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -6888,7 +6888,7 @@
 			(at -15.24 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.32)
+				(offset 0 -0.2)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
@@ -11911,7 +11911,7 @@
 		(path "/08e4227b-046c-4ad8-9776-7343b4785b81/aa2ab5c5-f71e-4787-a418-b3271cb719a9")
 		(sheetname "right-logic")
 		(sheetfile "right-logic.kicad_sch")
-		(attr through_hole)
+		(attr smd)
 		(fp_line
 			(start 3.2 -1)
 			(end 3.2 -4.5)
@@ -12010,20 +12010,18 @@
 			(net 3 "/GND")
 			(uuid "cc89cc74-c20b-41c1-9fc4-f9b62d23f209")
 		)
-		(pad "M1" thru_hole circle
+		(pad "" np_thru_hole circle
 			(at 0 -4.125 180)
-			(size 0.85 0.85)
+			(size 0.75 0.75)
 			(drill 0.75)
 			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
 			(uuid "8e8ec326-1afb-42e5-a6b2-4992a8773b85")
 		)
-		(pad "M1" thru_hole circle
+		(pad "" np_thru_hole circle
 			(at 0 -1.375 180)
-			(size 0.85 0.85)
+			(size 0.75 0.75)
 			(drill 0.75)
 			(layers "*.Cu" "*.Mask")
-			(remove_unused_layers no)
 			(uuid "e7eaa60a-a086-4078-a996-7a9e174ec0a4")
 		)
 		(embedded_fonts no)
@@ -17753,7 +17751,7 @@
 		(uuid "11e9d891-109d-406e-9494-d0a757d8552b")
 	)
 	(segment
-		(start 164.9256 21.5513)
+		(start 165.0256 21.4513)
 		(end 162.8565 23.6204)
 		(width 0.25)
 		(layer "B.Cu")
@@ -17842,7 +17840,7 @@
 	)
 	(segment
 		(start 163.88 16.955)
-		(end 164.9256 18.0006)
+		(end 165.0256 18.1006)
 		(width 0.25)
 		(layer "B.Cu")
 		(net 5)
@@ -17881,8 +17879,8 @@
 		(uuid "a8809672-2d75-4f95-9d93-9a002992ab58")
 	)
 	(segment
-		(start 164.9256 18.0006)
-		(end 164.9256 21.5513)
+		(start 165.0256 18.1006)
+		(end 165.0256 21.4513)
 		(width 0.25)
 		(layer "B.Cu")
 		(net 5)
@@ -17953,8 +17951,8 @@
 		(uuid "0a5a6faa-abdb-4b40-bc37-099d35d4f8b5")
 	)
 	(segment
-		(start 178.7578 5.525)
-		(end 177.3293 6.9535)
+		(start 178.6578 5.525)
+		(end 177.2293 6.9535)
 		(width 0.25)
 		(layer "F.Cu")
 		(net 6)
@@ -17969,7 +17967,7 @@
 		(uuid "285c9c10-52c9-4147-ba11-b07c5a717730")
 	)
 	(segment
-		(start 177.3293 6.9535)
+		(start 177.2293 6.9535)
 		(end 174.1168 6.9535)
 		(width 0.25)
 		(layer "F.Cu")
@@ -17994,7 +17992,7 @@
 	)
 	(segment
 		(start 183.8429 5.525)
-		(end 178.7578 5.525)
+		(end 178.6578 5.525)
 		(width 0.25)
 		(layer "F.Cu")
 		(net 6)

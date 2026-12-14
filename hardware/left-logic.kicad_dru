@@ -1,0 +1,9 @@
+(version 1)
+
+# Component holes use JLCPCB's two-layer, 1 oz minimum, with 0.25 mm preferred.
+# The six switch pads beside the battery bays retain 1.50 mm bores and use
+# 1.86 mm minor pad dimensions: 0.18 mm rings and 0.255 mm cutout clearance.
+# Routing vias have a separate 0.15 mm annular minimum in the project settings.
+(rule "Component PTH annular ring"
+  (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
+  (constraint annular_width (min 0.18mm) (opt 0.25mm)))
