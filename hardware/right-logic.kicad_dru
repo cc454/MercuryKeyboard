@@ -7,3 +7,9 @@
 (rule "Component PTH annular ring"
   (condition "A.Type == 'Pad' && A.Pad_Type == 'Through-hole'")
   (constraint annular_width (min 0.18mm) (opt 0.25mm)))
+
+# Physical clearance also applies to pads on the same net; electrical DRC alone
+# permits the via-in-pad placements that can wick solder out of these joints.
+(rule "Via clearance from all component pads"
+  (condition "A.Type == 'Via' && B.Type == 'Pad'")
+  (constraint physical_clearance (min 0.25mm)))

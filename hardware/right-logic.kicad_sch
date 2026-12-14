@@ -252,7 +252,7 @@
  (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "9f0e95a4-d452-4b3e-a312-8fdf6cc1cc2c")
  (property "Reference" "D29" (at 100.3300 59.3000 0) (effects (font (size 0.98 0.98)) ))
  (property "Value" "1N4148W" (at 100.3300 61.0000 0) (effects (font (size 0.83 0.83)) ))
- (property "Footprint" "mercury48:D_SOD123_NarrowSilk" (at 100.3300 63.5000 0) (effects (font (size 1.0 1.0)) (hide yes)))
+ (property "Footprint" "keebee:D_SOD123" (at 100.3300 63.5000 0) (effects (font (size 1.0 1.0)) (hide yes)))
  (property "Datasheet" "" (at 100.3300 63.5000 0) (effects (font (size 1.0 1.0)) (hide yes)))
  (pin "1" (uuid "8a73d0ad-566c-4b3c-970d-f93cab496a49")) (pin "2" (uuid "600fc6da-d910-46c9-a6e3-c20a5eaeabd6"))
  (instances (project "right-logic" (path "/08e4227b-046c-4ad8-9776-7343b4785b81" (reference "D29") (unit 1)))))
