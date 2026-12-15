@@ -1,0 +1,65 @@
+{
+  "footprints": 126,
+  "halves": {
+    "left": {
+      "source_footprints_verified": 61,
+      "source_tracks_and_vias_verified": 355,
+      "minimum_round_npth_to_copper_mm": 0.2185,
+      "power_to_reset_spacing_along_rear_edge_mm": 10.475,
+      "reset_and_controller_anchors_preserved": true
+    },
+    "right": {
+      "source_footprints_verified": 61,
+      "source_tracks_and_vias_verified": 394,
+      "minimum_round_npth_to_copper_mm": 0.2185,
+      "power_to_reset_spacing_along_rear_edge_mm": 10.475,
+      "reset_and_controller_anchors_preserved": true
+    }
+  },
+  "tabs": [
+    {
+      "reference": "MB1",
+      "x_mm": 11.737499999999997,
+      "holes": 18,
+      "copper_gap_mm": 10.687,
+      "control_envelope_gap_mm": 23.525
+    },
+    {
+      "reference": "MB2",
+      "x_mm": 31.737499999999997,
+      "holes": 18,
+      "copper_gap_mm": 2.0312,
+      "control_envelope_gap_mm": 3.525
+    },
+    {
+      "reference": "MB3",
+      "x_mm": 90.7375,
+      "holes": 18,
+      "copper_gap_mm": 5.1714,
+      "control_envelope_gap_mm": 7.25
+    },
+    {
+      "reference": "MB4",
+      "x_mm": 128.7375,
+      "holes": 18,
+      "copper_gap_mm": 5.6232,
+      "control_envelope_gap_mm": 45.25
+    }
+  ],
+  "panel_size_mm": [
+    140.6237,
+    152.0
+  ],
+  "routed_gap_mm": 2.0,
+  "isolated_net_count": 88,
+  "trace_segments": 720,
+  "vias": 29,
+  "original_outline_and_cutouts_preserved": true,
+  "courtyard_exception": "SW51/SW52 only: install after depanelization",
+  "exported_drills_verified": 396,
+  "exported_mask_via_clearance_mm": {
+    "F_Mask": 0.4426,
+    "B_Mask": 0.3458
+  },
+  "assembly_placements_verified": 48
+}
