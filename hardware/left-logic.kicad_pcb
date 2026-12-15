@@ -6787,7 +6787,7 @@
 			(at 7.62 -7.62 270)
 			(size 1.55 1.95)
 			(drill 1.05
-				(offset 0 -0.2)
+				(offset 0 -0.27)
 			)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
