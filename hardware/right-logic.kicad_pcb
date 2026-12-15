@@ -12767,7 +12767,7 @@
 	(footprint "mercury48:YSS-1203_Reversible"
 		(layer "B.Cu")
 		(uuid "26e8a1ca-9d48-4999-b6d7-5a95b9d11cf0")
-		(at 191 -6.475 180)
+		(at 189.55 -6.475 180)
 		(descr "TRU COMPONENTS 1386941 YSS-1203, reversible 3-pin side-actuated slide switch. Housing face is 2.45 mm from the pin row. https://asset.conrad.com/media10/add/160267/c1/-/en/001565760DS00/datenblatt-1565760-tru-components-1386941-yss-1203-schiebeschalter-6-vdc-03-a-2-x-ausein-1-st.pdf")
 		(tags "YSS-1203 SPDT slide power edge reversible")
 		(property "Reference" "SW52"
@@ -15402,7 +15402,7 @@
 		)
 	)
 	(gr_text "POWER"
-		(at 191 -3.15 0)
+		(at 189.55 -3.15 0)
 		(layer "F.SilkS")
 		(uuid "5d24afed-f7ab-4f05-8fa9-c5ac48125b1d")
 		(effects
@@ -15611,7 +15611,7 @@
 		)
 	)
 	(gr_text "POWER"
-		(at 191 -3.15 0)
+		(at 189.55 -3.15 0)
 		(layer "B.SilkS")
 		(uuid "a546a877-141c-4dbc-a722-578d4873935d")
 		(effects
@@ -18585,7 +18585,7 @@
 		(uuid "2d78eb21-4826-4222-8b0a-16ab6c603201")
 	)
 	(segment
-		(start 191 -5.4733)
+		(start 189.55 -4.0233)
 		(end 187.8139 -2.2872)
 		(width 0.25)
 		(layer "F.Cu")
@@ -18609,8 +18609,8 @@
 		(uuid "8efd3f91-64e8-4d29-ba16-5f7b070a9ad7")
 	)
 	(segment
-		(start 191 -6.475)
-		(end 191 -5.4733)
+		(start 189.55 -6.475)
+		(end 189.55 -4.0233)
 		(width 0.25)
 		(layer "F.Cu")
 		(net 14)
@@ -18881,8 +18881,8 @@
 		(uuid "73709623-b7e7-416a-8e0d-bd7e333fe604")
 	)
 	(segment
-		(start 185.39 -3.365)
-		(end 188.5 -6.475)
+		(start 183.94 -3.365)
+		(end 187.05 -6.475)
 		(width 0.25)
 		(layer "B.Cu")
 		(net 43)
@@ -18890,7 +18890,7 @@
 	)
 	(segment
 		(start 179.12 -3.365)
-		(end 185.39 -3.365)
+		(end 183.94 -3.365)
 		(width 0.25)
 		(layer "B.Cu")
 		(net 43)

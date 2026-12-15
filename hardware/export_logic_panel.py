@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export the v1.16 logic boards, two-up panel, diode assembly data and checks.
+"""Export the v1.17 logic boards, two-up panel, diode assembly data and checks.
 
 Requires kicad-cli, pcbnew, shapely and matplotlib. Build the panel first with
 panelize_logic.py. Output is rejected if the panel is stale or DRC fails.
@@ -57,7 +57,7 @@ def preview(path, output):
             ax.annotate(f"MB{i}", (x, 76), (x, 85 if detail else 81), ha="center", fontsize=9,
                         arrowprops={"arrowstyle": "-", "lw": 0.6}, color="#825000")
         if detail:
-            for x0, x1, label in [(38.7625, 45.7625, "Reset"), (46.5125, 57.5125, "Power"),
+            for x0, x1, label in [(38.7625, 45.7625, "Reset"), (47.9625, 57.5125, "Power"),
                                    (61.6875, 79.9875, "Controller / USB-C")]:
                 ax.axvspan(x0, x1, color="#8899aa", alpha=0.15)
                 ax.text((x0 + x1) / 2, 63.5, label, ha="center", va="top", fontsize=8,
@@ -133,5 +133,5 @@ def export(output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, default=HARDWARE.parent / "fabrication" / "prototype-v1.16")
+    parser.add_argument("--output", type=Path, default=HARDWARE.parent / "fabrication" / "prototype-v1.17")
     export(parser.parse_args().output)

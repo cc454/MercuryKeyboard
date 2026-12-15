@@ -200,7 +200,7 @@ def build(output):
 
     title = board.GetTitleBlock()
     title.SetTitle("Mercury 48 logic panel — top to top")
-    title.SetRevision("v1.16 panel")
+    title.SetRevision("v1.17 panel")
     title.SetComment(0, "2 mm routed gap; 4 mouse-bite tabs; separate before fitting rear controls/controllers")
     board.Save(str(output / f"{NAME}.kicad_pcb"))
     pcb_path = output / f"{NAME}.kicad_pcb"

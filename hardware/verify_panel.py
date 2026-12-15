@@ -104,6 +104,21 @@ def verify(fabrication_dir=None, panel_path=None):
         source_path = HARDWARE / f"{half}-logic.kicad_pcb"
         require(hashlib.sha256(source_path.read_bytes()).hexdigest() == manifest["source_boards"][half]["sha256"], "Stale panel source hash")
         source = pcbnew.LoadBoard(str(source_path))
+        source_footprints = {f.GetReference(): f for f in source.GetFootprints()}
+        # Keep the established reset/USB locations while matching the power
+        # switch spacing along the rear edge on the two assembled halves.
+        reset_ref, power_ref, controller_ref, reset_x, controller_x = (
+            ("SW22", "SW51", "U1", 9.525, 38.15) if half == "left"
+            else ("SW44", "SW52", "U2", 200.025, 171.5))
+        reset, power, controller = [source_footprints[r] for r in (reset_ref, power_ref, controller_ref)]
+        require(xy(reset.GetPosition()) == (reset_x, -9.0188), f"{half}: reset anchor moved")
+        require(xy(controller.GetPosition()) == (controller_x, 11.875), f"{half}: controller/USB anchor moved")
+        require(reset.GetOrientationDegrees() == 180 and controller.GetOrientationDegrees() == -90,
+                f"{half}: reset/controller rotated")
+        power_x, power_y = xy(power.GetPosition())
+        reset_spacing = power_x - reset_x if half == "left" else reset_x - power_x
+        require(abs(reset_spacing - 10.475) < 0.001 and power_y == -6.475
+                and power.GetOrientationDegrees() == 180, f"{half}: power/reset spacing or orientation")
         expected_shape = transformed(substrate(source), half)
         source_shapes.append(expected_shape)
         require(shape.buffer(0.002).covers(expected_shape), f"{half}: removed original substrate")
@@ -141,7 +156,9 @@ def verify(fabrication_dir=None, panel_path=None):
                 npth_gaps.append(gap)
         report["halves"][half] = {"source_footprints_verified": len(source.GetFootprints()),
                                   "source_tracks_and_vias_verified": len(source.GetTracks()),
-                                  "minimum_round_npth_to_copper_mm": round(min(npth_gaps), 4)}
+                                  "minimum_round_npth_to_copper_mm": round(min(npth_gaps), 4),
+                                  "power_to_reset_spacing_along_rear_edge_mm": round(reset_spacing, 4),
+                                  "reset_and_controller_anchors_preserved": True}
     require(Counter(expected_tracks) == Counter(track_signature(t) for t in board.GetTracks()), "Changed/dropped/extra routing or via tenting")
     require(source_nets["left"].isdisjoint(source_nets["right"]), "Halves share a net")
     require({str(n) for n in board.GetNetsByName() if str(n)} == source_nets["left"] | source_nets["right"], "Unexpected panel nets")
